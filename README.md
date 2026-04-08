@@ -62,36 +62,7 @@ FinTrade AI/
 - Python 3.8 or higher
 - pip or conda package manager
 
-### Setup
-
-1. Clone the repository:
-```bash
-git clone https://github.com/yourusername/FinTrade-AI.git
-cd FinTrade-AI
-```
-
-2. Create a virtual environment:
-```bash
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-```
-
-3. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-
 ## 📊 Usage
-
-### Quick Start - Run Full Pipeline
-
-Execute the complete trading system:
-
-```bash
-python main.py
-```
-
-This will:
 - Fetch 3+ years of historical stock data
 - Train LSTM models for price prediction
 - Train DQN agent for automated trading
@@ -299,53 +270,8 @@ See `requirements.txt` for complete list.
 - Implement rate limiting for API calls
 - Use HTTPS for all web communications
 
-## 📖 Learning Resources
-
-- [LSTM Paper](https://www.researchgate.net/publication/13853244_Long_Short-term_Memory)
-- [DQN Paper](https://www.nature.com/articles/nature14236)
-- [Technical Analysis](https://en.wikipedia.org/wiki/Technical_analysis)
-- [Backtesting Guide](https://en.wikipedia.org/wiki/Backtesting)
-
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License - see [LICENSE](LICENSE) file for details.
-
-## ✨ Contributors
-
-- Your Name - [GitHub](https://github.com)
-
-## 📞 Support
-
-For issues or questions:
-- Open an issue on GitHub
-- Check existing documentation
-- Review code comments
-
-## 🎓 Academic Citation
-
-If you use this project in research, please cite:
-
-```bibtex
-@software{fintrade_ai_2024,
-  author = {YourName},
-  title = {FinTrade AI: Intelligent Algorithmic Trading System},
-  year = {2024},
-  url = {https://github.com/yourusername/FinTrade-AI}
-}
-```
-
----
-
 **Built with ❤️ for algorithmic trading enthusiasts**
 
 ⭐ If you find this project useful, please consider giving it a star!
 
-Last Updated: March 2024
+Last Updated: March 2026
